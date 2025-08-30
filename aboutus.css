@@ -1,0 +1,36 @@
+body {
+  background: linear-gradient(to right, #4b2e2a);
+}
+.e {
+  text-align: center;
+  font-size: 50px;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  color: whitesmoke;
+  margin-bottom: 20px;
+}
+.cof {
+  float: right;
+  height: 30%;
+  width: 30%;
+  border-radius: 50%;
+}
+.para {
+  width: 65%;
+  font-size: 30px;
+  text-align: left;
+  line-height: 1.5;
+  color: wheat;
+  text-align: justify;
+  padding-left: 20px;
+}
+.bt {
+  background-color: burlywood;
+  padding-left: 20px;
+  margin-left: 20px;
+  font-size: 30px;
+  border-radius: 100px;
+  outline-color: blueviolet;
+  color: #4b2f2f;
+  cursor: pointer;
+}

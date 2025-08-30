@@ -1,0 +1,65 @@
+img {
+  opacity: 40%;
+  position: relative;
+  display: inline-block;
+}
+.gh {
+  position: absolute;
+  display: flex;
+  justify-content: space-around;
+  right: 10%;
+  font-size: 50px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: #4b2e2b;
+  cursor: pointer;
+  border: none;
+}
+
+.gh a {
+  color: #fdf5e6;
+  margin-right: 10px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.gh nav a:hover {
+  color: goldenrod;
+}
+.fa-mug-hot {
+  position: absolute;
+  top: 5%;
+  bottom: 50%;
+  right: 97%;
+  font-size: 30px;
+}
+.t {
+  position: absolute;
+  top: 10%;
+  left: 35%;
+  font-size: 60px;
+  color: #4b2e2b;
+  text-align: center;
+}
+.w {
+  position: absolute;
+  top: 50%;
+  font-size: 20px;
+  right: 15%;
+  color: #6f4e37;
+}
+h3 {
+  text-align: center;
+  position: absolute;
+  top: 55%;
+  font-size: 20px;
+  left: 30%;
+  color: #6f4e37;
+}
+.btn {
+  position: absolute;
+
+  top: 65%;
+  left: 45%;
+  border: none;
+  font-size: 30px;
+  border-radius: 50%;
+}
